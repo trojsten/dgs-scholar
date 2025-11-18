@@ -1,0 +1,18 @@
+captions:
+  problem:
+    singular: "problem"
+    plural: "problems"
+  solution:
+    singular: "solution"
+    plural: "solutions"
+
+homework:
+  title: "exercise sheet"
+  deadline: "deadline"
+  disclaimer:
+    foreword: "Submit your solutions via Moodle before"
+    midword: " "
+    aftword: " "
+
+handout:
+  title: "handout"
